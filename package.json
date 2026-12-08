@@ -19,7 +19,7 @@
     "@astrojs/markdown-remark": "^7.3.10",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.7",
-    "@aws-sdk/client-s3": "^3.1179.0",
+    "@aws-sdk/client-s3": "^3.1185.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.4",
     "astro": "^7.4.14",
