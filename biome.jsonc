@@ -7,7 +7,14 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": ["**", "!!.cursor", "!!dist", "!!.astro", "!!.wrangler"]
+    "includes": [
+      "**",
+      "!!.cursor",
+      "!!dist",
+      "!!.astro",
+      "!!.wrangler",
+      "!!.cloudflare"
+    ]
   },
   "formatter": {
     "enabled": true,
